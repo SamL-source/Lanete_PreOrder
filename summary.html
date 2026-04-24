@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summary</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f1d9ff;
+        }
+
+        .container {
+            width: 500px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 50px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        
+        button {
+            padding: 10px;
+            width: 100%;
+            margin-top: 5px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <h2>Order Summary</h2>
+
+        <p>Customer Name: <span id="showName"></span></p>
+
+        <p>Product Name: <span id="showVariant"></span></p>
+
+        <p>Quantity: <span id="showQuantity"></span></p>
+
+        <p>Total Amount: ₱<span id="showTotal"></span></p>
+
+        <p>Pickup Method: <span id="showPickup"></span></p>
+
+        <p>Address: <span id="showAddress"></span></p>
+
+        <p>Thank you for your order!</p>
+
+        <button type="button" onclick="window.location.href='preorder.html'">
+            Back to Order Form
+        </button>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>

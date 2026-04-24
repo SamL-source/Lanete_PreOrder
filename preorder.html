@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preorder</title>
+      <style>
+
+    body {
+      font-family: Arial;
+      background-color: #f1d9ff;
+    }
+
+    .container {
+      width: 500px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 50px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+  input, select {
+    width: 95%;
+    padding: 8px;
+    margin: 8px 0;
+  }
+
+  .choice p {
+    margin-bottom: 10px;
+  }
+
+  .choice label {
+    display: inline-block;
+    width: 250px;
+    margin-bottom: 12px;
+  }
+
+  .choice input {
+    width: auto;
+    margin: 0;
+    padding: 0;
+  }
+
+    #terms {
+      width: 10%;
+    }
+
+    button {
+      padding: 10px;
+      width: 100%;
+      margin-top: 5px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+
+    .error {
+      color: red;
+      margin-bottom: 10px;
+      min-height: 18px;
+    }
+  </style>
+
+</head>
+<body>
+
+  <div class="container">
+    <h2>Science Project Pre-Order</h2>
+      <p>
+        <b>KamoTech T.O.P.S.</b> is a two-in-one tool that detects pH (acidity, neutrality, alkalinity) and possible food spoilage in high-protein foods.
+        It is made from kamote tops extract, cornstarch, glycerin, and distilled water. This is an affordable, an easy to use, and
+        environmental-friendly tool. 
+      </p>
+    <!-- Error Message Area -->
+    <div id="errorMsg" class="error"></div>
+
+    <form onsubmit="return handleOrder()">
+      
+      <label>Name:</label>
+      <input type="text" id="name">
+
+      <label>Product:</label>
+      <select id="variant">
+          <option value="">Select</option>
+          <option value="63.75">50 pcs (Php 63.75)</option>
+          <option value="102">80 pcs (Php 102)</option>
+          <option value="127.5">100 pcs (Php 127.5)</option>
+      </select>
+
+      <label>Quantity:</label>
+      <input type="number" id="quantity">
+
+      <label>Pickup Method:</label>
+      <select id="pickup">
+        <option value="">Select</option>
+        <option value="Delivery">Delivery</option>
+        <option value="Meetup">Meetup</option>
+      </select>
+
+      <label>Address (for delivery only):</label>
+      <input type="text" id="address">
+
+      <label>
+        <input type="checkbox" id="terms"> I accept terms
+      </label>
+      <br><br>
+
+
+      <button type="button" onclick="loadPreviousOrder()">Load Previous Order</button>
+      <button type="submit">Submit</button>
+
+    </form>
+  </div>
+     
+  <script src="script.js"></script>
+
+</body>
+</html>
